@@ -1,0 +1,6 @@
+@RealEstateMonitoring.Server_HostAddress = http://localhost:5128
+
+GET {{RealEstateMonitoring.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

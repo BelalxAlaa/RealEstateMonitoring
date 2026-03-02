@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="realestatemonitoring.client/realestatemonitoring.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="RealEstateMonitoring.Server/RealEstateMonitoring.Server.csproj" />
+</Solution>
