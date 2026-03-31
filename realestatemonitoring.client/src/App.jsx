@@ -175,14 +175,14 @@ function App() {
                     ? dataToSend.startDate 
                     : new Date(dataToSend.startDate).toISOString().split('T')[0];
 
-                const trimmedBudget = dataToSend.budget?.trim();
                 const trimmedDescription = dataToSend.description?.trim();
+                const budgetValue = dataToSend.budget ? parseFloat(dataToSend.budget) : null;
 
                 dataToSend = {
                     ...dataToSend,
                     startDate: new Date(`${dateStr}T00:00:00Z`).toISOString(),
                     clientId: parseInt(dataToSend.clientId),
-                    budget: trimmedBudget ? parseFloat(trimmedBudget) : null,
+                    budget: budgetValue,
                     description: trimmedDescription ? trimmedDescription : null
                 };
             }
